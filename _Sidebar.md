@@ -11,4 +11,4 @@
 
 ## 명세
 
-- [API]()
+- [API](https://github.com/woowacourse-teams/2020-seller-lee-company/wiki/API)
