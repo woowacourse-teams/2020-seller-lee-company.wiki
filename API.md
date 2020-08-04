@@ -1,3 +1,5 @@
+## 게시글
+
 <details>
 <summary>게시글 생성(Req)</summary>
 <pre>
@@ -40,6 +42,27 @@
   tags: object
   member: object
   favorite: object
+}
+</pre>
+</details>
+
+## 회원
+
+<details>
+<summary>로그인(Req)</summary>
+<pre>
+{
+  email: string
+  password: string
+}
+</pre>
+</details>
+
+<details>
+<summary>로그인 성공(Res)</summary>
+<pre>
+{
+  id: number
 }
 </pre>
 </details>
