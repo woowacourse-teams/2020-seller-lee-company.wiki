@@ -1,4 +1,4 @@
-## 게시글
+### 게시글
 
 <details>
 <summary>게시글 생성(Req)</summary>
@@ -46,7 +46,7 @@
 </pre>
 </details>
 
-## 회원
+### 회원
 
 <details>
 <summary>로그인(Req)</summary>
