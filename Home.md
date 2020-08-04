@@ -1,1 +1,2 @@
-Welcome to the 2020-seller-lee-company wiki!
+중고 거래를 더 쉽고 간편하게 도와드릴게요.
+당신의 비서 Seller. Lee
