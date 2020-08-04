@@ -5,8 +5,7 @@
 
 ## 컨벤션
 
-- [Git flow]()
-- [Git commit]()
+- [Git](https://github.com/woowacourse-teams/2020-seller-lee-company/wiki/Git)
 - [개발]()
 
 ## 명세
