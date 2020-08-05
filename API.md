@@ -19,7 +19,7 @@
 <summary>피드 조회(Res)</summary>
 <pre>
 {
-  id: number
+  articleId: number
   favoriteCount: number
   tags: object
   photos: object
